@@ -10,10 +10,7 @@
    ========================================================================== */
 
 :root {
-  /* Palette pulled from Evie's reference swatches: warm lamplight yellow and
-     amber sitting above a run of cool teals into near-black navy - reads like
-     a flashlight beam in the dark, which suits a horror/VR-leaning games
-     portfolio without tipping the whole site into "dark mode". */
+  /* Palette */
   --bg: #FEEBEA;
   --bg-alt: #F1EDE1;
   --ink: #1C262B;
